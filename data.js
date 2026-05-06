@@ -1,0 +1,23 @@
+const logs = [
+  "2026-04-17 10:00:23 | INFO | User login success: userId=123",
+  "2026-04-17 10:01:10 | ERROR | Database connection failed",
+  "2026-04-17 10:02:45 | INFO | User logout: userId=123",
+  "2026-04-17 10:03:12 | WARNING | CPU usage high",
+  "2026-04-17 10:04:01 | ERROR | Timeout when calling API",
+  "2026-04-17 10:05:33 | INFO | User login success: userId=456",
+  "2026-04-17 10:06:21 | WARNING | Memory usage high",
+  "2026-04-17 10:07:55 | ERROR | Failed to write file",
+  "2026-04-17 10:08:30 | INFO | Scheduled job executed",
+  "2026-04-17 10:09:12 | ERROR | API returned 500 status",
+  "2026-04-17 10:10:45 | INFO | User updated profile",
+  "2026-04-17 10:11:22 | WARNING | Disk space low",
+  "2026-04-17 10:12:03 | ERROR | Network unreachable",
+  "2026-04-17 10:13:37 | INFO | Password changed",
+  "2026-04-17 10:14:59 | ERROR | Timeout when connecting to DB",
+  "2026-04-17 10:15:44 | INFO | User login success: userId=789",
+  "2026-04-17 10:16:20 | WARNING | High response time",
+  "2026-04-17 10:17:05 | ERROR | API authentication failed",
+  "2026-04-17 10:18:42 | INFO | Email sent successfully",
+  "2026-04-17 10:19:18 | ERROR | Unexpected null pointer",
+];
+module.exports = {logs}
